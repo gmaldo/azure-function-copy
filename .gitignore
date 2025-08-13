@@ -13,6 +13,7 @@ override.tf.json
 *_override.tf.json
 .terraformrc
 terraform.rc
+suscriptionid.txt
 
 # Azure Functions
 function/.venv/
@@ -24,6 +25,7 @@ function/local.settings.json
 function/.funcignore
 
 # Python
+.python_packages
 __pycache__/
 *.py[cod]
 *$py.class
@@ -41,6 +43,7 @@ parts/
 sdist/
 var/
 wheels/
+bin/
 share/python-wheels/
 *.egg-info/
 .installed.cfg
